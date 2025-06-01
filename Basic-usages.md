@@ -10,6 +10,8 @@ PlanetLib.initialize(this);
 
 to the beginning of your onEnable function (or onLoad if you wish to use it in it).
 
+---
+
 ## Optional hooks
 
 if you wish to use the optional features provided in this lib, you may add the corresponding `Required` value in the parameters of the initialize function:
@@ -23,6 +25,8 @@ Possible dependencies:
 - Required.VAULT: Vault hook for economical operations in the SimplePlayer class (This option will shut the plugin down if vault isn't present)
 - Required.NBT: For GUI-related operations/NbtHook usages. (This option doesn't require any external plugin, but will load the NBTAPI on 
 initialize)
+
+---
 
 ## Wrappers
 
@@ -55,6 +59,8 @@ This is the wrapper class for the Bukkit `CommandSender` class.
 
 *All of them have `.equals()` and `.hashCode()` support, and their static `.of()` functions should be used to convert other objects to their type.*
 
+---
+
 ## Folia support
 
 The library contains [Folialib](https://github.com/TechnicallyCoded/FoliaLib) for Folia support. Instead of using BukkitRunnables/BukkitTasks, you should use the scheduler provided by the FoliaLib. To do this, you can always use `Planetlib.getScheduler()` to get a scheduler instance and use its functions to register tasks.
@@ -62,6 +68,8 @@ The library contains [Folialib](https://github.com/TechnicallyCoded/FoliaLib) fo
 Also, teleportation should be replaced with either the `.teleport()` function in the `SimplePlayer` wrapper or the `Planetlib.getScheduler().teleportAsync()` function if you wish to support Folia.
 
 For more information about Folia, you may read the official documentation at [its repository](https://github.com/PaperMC/Folia).
+
+---
 
 ## Message system
 
@@ -108,7 +116,9 @@ public final class YourPlugin extends JavaPlugin {
 
 With this example, you can use the getMessage function to fetch any message in the language file.
 
-## Command
+---
+
+## Commands
 
 The command system in PlanetLib can help you in handling commands and subcommand in your plugin.
 
